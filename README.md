@@ -29,10 +29,10 @@ Este projeto é um **CRUD (Create, Read, Update, Delete)** simples para gerencia
 ```text
 CRUD/
 │
-├── main.py               # Menu e interação com o usuário
-├── conexao_banco.py      # Conexão e funções CRUD
+├── main.py               
+├── conexao_banco.py      
 ├── database/
-│   └── estrutura_tblog.sql  # Estrutura da tabela MySQL
+│   └── estrutura_tblog.sql  
 ├── .gitignore
 └── README.md
 ```
